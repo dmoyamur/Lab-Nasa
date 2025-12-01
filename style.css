@@ -1,0 +1,72 @@
+#imgVideo img{
+    max-width: 600px;
+    width: 100%;
+    height: 600px;
+}
+
+#imgVideo video{
+    max-width: 500px;
+    width: 100%;
+    height: auto;
+}
+
+h3{
+    text-align: center;
+    font-weight: bold!important;
+    font-style: oblique;
+    color: red!important;
+}
+
+h1{
+    text-align: center;
+}
+
+.imgCard img{
+    max-width: 200px;
+    width: 100%;
+    height: 200px;
+}
+
+.imgCard video{
+    max-width: 100px;
+    width: 80%;
+    height: 200px;
+}
+
+#misFavoritos{
+    display: flex;
+    gap: 20px;
+}
+
+.modal-title{
+    color: blue;
+}
+
+#btnFavorito{
+    background-color: rgb(61, 60, 60);
+    color: white;
+    font-size: 25px;
+}
+
+#btnBorrarTodo{
+    background-color: rgb(61, 60, 60);
+    color: white;
+    font-size: 25px;
+}
+
+h2{
+    background-color: rgb(204, 202, 202);
+    color: white;
+}
+
+#consultaFecha{
+    background-color: rgb(61, 60, 60);
+    color: white;
+    font-size: 25px;
+}
+
+.eliminarFav{
+    float: right;
+    size: 100px;
+}
+
